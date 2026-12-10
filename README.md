@@ -1,3 +1,5 @@
+[Telegram_sticker 中文使用说明](STICKER_SHARE.md) · [下载 APK](https://github.com/cddada/Telegram_sticker/releases)
+
 ## Telegram messenger for Android
 
 [Telegram](https://telegram.org) is a messaging app with a focus on speed and security. It’s superfast, simple and free.

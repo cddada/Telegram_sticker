@@ -11678,4 +11678,8 @@
     <string name="FpnvConsentCountry">Country</string>
     <string name="FpnvConsentMccMnc">MCC / MNC</string>
     <string name="FpnvConsentPhoneNumber">Phone Number</string>
+    <string name="StickerShareExternal">分享贴纸到其他应用</string>
+    <string name="StickerShareDownloading">正在下载贴纸…</string>
+    <string name="StickerSharePreparing">正在转换贴纸…</string>
+    <string name="StickerShareFailed">贴纸转换或分享失败，请重试。</string>
 </resources>
